@@ -7,6 +7,15 @@ ve Uçan Ambulans İniş (UAİ) alanlarını tespit eden bir sistem geliştiriyo
 Sistem ayrıca taşıtların hareket durumunu ve iniş alanlarının uygunluğunu
 belirleyecek.
 
+## Güncel durum
+
+İnsan ve taşıt tespiti için VisDrone’da 24.198 etiketli eğitim karesi doğrulandı.
+Güvenli iniş için üç çekimden 124 kare eğitim adayı olarak seçildi.
+Sıradaki adım, etiketleri ortak biçime getirip ilk model eğitimini başlatmak.
+
+- [Veri seti sonuç raporu](veri-seti-sonuc-raporu.md)
+- [İniş alanı sınıf dağılımı](inis-sinif-dagilimi-124.csv)
+
 ## Veri seti incelemesi
 
 1 Aralık 2026 tarihinde Roboflow `teknofest-hypqb` veri setinin v1 sürümünü
@@ -24,11 +33,6 @@ YOLOv8 biçiminde inceledim.
 Görüntü sayıları çoğaltılmış örnekleri içerir. Kaynak sayımında aynı dosya
 adından üretilen kopyalar birlikte sayılmıştır. Geçerli kutu sayımında sınıf
 numarası, etiket biçimi ve kutu koordinatları kontrol edilmiştir.
-
-## Sonraki adım
-
-Görüntüleri kaynak uçuşlarına göre inceleyip bağımsız bir test kümesi
-ayırmak. Model eğitimi ve başarı ölçümleri bu adımdan sonra yapılacaktır.
 
 ## Kaynaklar
 
